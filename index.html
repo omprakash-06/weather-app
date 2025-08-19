@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+  <div class="app">
+    <div class="search">
+      <input type="text" placeholder="Enter city name">
+      <button><i class="ri-search-line"></i></button>
+    </div>
+
+    <div class="current-weather card">
+      <h2 class="city">City</h2>
+      <img class="weather-icon" src="" alt="Weather icon">
+      <h1 class="temp">0°C</h1>
+      <p>💧 Humidity: <span class="humidity">0%</span></p>
+      <p>🌬️ Wind: <span class="wind">0 km/h</span></p>
+      <p>🌅 Sunrise: <span class="sunrise">--:--</span></p>
+      <p>🌇 Sunset: <span class="sunset">--:--</span></p>
+    </div>
+
+    <h2>7-Day Forecast</h2>
+    <div class="forecast"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
